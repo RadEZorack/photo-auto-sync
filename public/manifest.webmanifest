@@ -1,0 +1,18 @@
+{
+  "name": "PhotoSync",
+  "short_name": "PhotoSync",
+  "description": "Offline-first photo capture and shared gallery prototype",
+  "start_url": "/gallery",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f8fb",
+  "theme_color": "#256f63",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

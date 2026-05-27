@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="PhotoSync">
+  <rect width="512" height="512" rx="96" fill="#256f63"/>
+  <path d="M142 172h54l24-34h72l24 34h54c22 0 40 18 40 40v142c0 22-18 40-40 40H142c-22 0-40-18-40-40V212c0-22 18-40 40-40Z" fill="#fff"/>
+  <circle cx="256" cy="282" r="72" fill="#121417"/>
+  <circle cx="256" cy="282" r="42" fill="#f4b942"/>
+  <path d="M362 230a18 18 0 1 0 0-36 18 18 0 0 0 0 36Z" fill="#d9674e"/>
+</svg>
